@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student profile & courses portal</title>
+    <link rel="stylesheet" href="ruma.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Welcome to My Student Portal</h1>
+        <nav>
+            
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+                <li><a href="#grades">Grades</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <hr>
+
+    <main>
+        <div id="home">
+            <h1>Home</h1>
+            <p>Welcome to my personal student portal. Here you can find information about my profile, courses, grades, and more.</p>
+        </div>
+        <hr>
+        
+        <div class="profile" id="profile">
+            <h1>My profile</h1>
+            <img src="/img/pic2.png" alt="student photo" height="200vh" width="250px">
+            <h2>Personal Information</h2>
+            <p><strong>Name:</strong> Ruma Bai</p>
+            <p><strong>Email:</strong> rumabai25@navgurukul.org</p>
+            <p><strong>Phone:</strong> +91 9399328560</p>
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Reading books</li>
+                <li>Playing football</li>
+                <li>Watching movies</li>
+                <li>Learning new programming languages</li>
+            </ul>
+            <h2>Goals</h2>
+            <ul>
+                <li>Become a full-stack web developer</li>
+                <li>Build my own tech startup</li>
+                <li>Contribute to open-source projects</li>
+            </ul>
+        </div>
+        <hr>
+        
+        <div id="courses">
+            <h1>My courses</h1>
+            <ol>
+                <div class="courses-card">
+                  <li>HTML</li>
+                  <p>Create structure of web pages using tags, headings, links, images, tables, and forms.</p><br>
+                  <button>Read More</button>
+                </div><br>
+
+                <div class="courses-card2">
+                  <li>CSS</li>
+                  <p>Design and style web pages using colors, fonts, layout, flexbox, and responsive design.</p><br>
+                  <button>Read More</button><br>
+                </div><br>
+                
+                <div class="courses-card3">
+                  <li>JAVASCRIPT</li>
+                  <p>Add interactivity using variables, functions, loops, events, and DOM manipulation.</p>
+                  <button>Read More</button>
+                </div>
+            </ol>
+        </div>
+
+        <div id="feedback">
+            <hr>
+            <h1>Feedback page</h1>
+            <form>
+                <label for="a">Name</label><br>
+                <input type="text" id="a" placeholder="Enter your name"><br><br>
+
+                <label for="c">Email</label><br>
+                <input type="text" id="a" placeholder="Enter your Email"><br><br>
+
+                <label>Did you find this website helpful?</label><br>
+                <input type="radio" id="yes" name="helpful" value="yes">
+                <label for="yes">yes</label>
+                <input type="radio" id="no" name="helpful" value="no">
+                <label for="no">no</label><br><br>
+                
+                <label for="rating">Rate tha portal:</label><br>
+                <select id="rating" Name="rating">
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Poor</option>
+                </select><br><br>
+
+                <label for="massge">Your Feedback</label><br>
+                <textarea id="message" name="message" rows="5" cols="40"></textarea><br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div><br>
+        <hr>
+
+
+        <div id="grades">
+            <h1>Grades table page</h1>
+            <table border="1">
+                <caption>student grades</caption>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Hindi</th>
+                        <th>English</th>
+                        <th>Maths</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ruma Bai</td>
+                        <td>75</td>
+                        <td>67</td>
+                        <td>70</td>
+                    </tr>
+                </tbody>
+                    <tr>
+                        <th scope="row" colspan="3">Total Credits</th>
+                        <td>212</td>
+                    </tr>
+            </table>
+        </div><br>
+        <hr>
+
+
+        <div id="contact">
+            <h1>Contact us</h1>
+            <p>you can reach me through tha following:</p><br><br>
+            <p><strong>Email:-</strong><a href="mailto:rumabai25@navgurukul.org">rumabai25@navgurukul.org</a></p><br>
+            <p><strong>Phone:-</strong><a href="let:9399328560">9399328560</a></p><br>
+            <p><strong>Address:-</strong>jashour, chattishgarh, india</p>
+        </div>
+        
+        <footer>
+            <address><br>
+                <center>
+                    <p>Created by Ruma Bai</p>
+                </center>
+            </address>
+        </footer>
+       
+    </main>
+
+</body>
+
+</html>
